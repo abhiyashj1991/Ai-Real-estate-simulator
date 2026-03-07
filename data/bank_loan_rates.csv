@@ -1,0 +1,11 @@
+bank_name,interest_rate,max_tenure_years,processing_fee_pct,max_loan_amount_cr
+SBI,8.50,30,0.35,10
+HDFC Bank,8.75,30,0.50,10
+ICICI Bank,8.75,30,0.50,10
+Axis Bank,8.85,30,1.00,5
+Bank of Baroda,8.40,30,0.25,10
+PNB,8.45,30,0.35,7
+Kotak Mahindra,8.85,20,0.50,5
+LIC Housing,8.50,30,0.50,10
+Union Bank,8.45,30,0.50,5
+Canara Bank,8.45,30,0.50,7
